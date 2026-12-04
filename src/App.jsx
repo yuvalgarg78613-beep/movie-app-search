@@ -1,5 +1,6 @@
 import "./App.css"
 import { useState } from "react"
+import { Analytics } from '@vercel/analytics/react'
 
 const App = () => {
   const [search, setSearch] = useState("");
@@ -47,6 +48,7 @@ const App = () => {
         )}
       </div>
     </div>
+    <Analytics />
   </>)
 }
 export default App
